@@ -1,0 +1,41 @@
+method,outcome,scenario,n,total_detection,abundance_detection,residual_detection,mean_total
+Calibrated excess Hill beta (proposed),hill_beta_excess,null,100,0.06,0.0,0.08,-0.00044785619282942057
+Calibrated excess Hill beta (proposed),hill_beta_excess,abundance,100,0.06,0.03,0.05,-6.0592597369520656e-05
+Calibrated excess Hill beta (proposed),hill_beta_excess,organization,100,1.0,0.0,1.0,0.18707927742619695
+Calibrated excess Hill beta (proposed),hill_beta_excess,mixed,100,1.0,0.06,1.0,0.1935553694730393
+Calibrated excess Hill beta (proposed),hill_beta_excess,shared_organization,100,0.19,0.06,0.08,0.006034552530629056
+Raw Hill beta,hill_beta_diversity,null,100,0.08,0.0,0.06,-0.00048575835486928417
+Raw Hill beta,hill_beta_diversity,abundance,100,1.0,0.31,0.05,-0.03173785920969036
+Raw Hill beta,hill_beta_diversity,organization,100,1.0,0.0,1.0,0.17346753712917642
+Raw Hill beta,hill_beta_diversity,mixed,100,1.0,0.21,1.0,0.15058438158290308
+Raw Hill beta,hill_beta_diversity,shared_organization,100,0.93,0.09,0.09,-0.02299581662046165
+"squidpy nhood z-score, r = 30 um",sq_z_r30,null,100,0.05,0.01,0.05,0.09090685687045032
+"squidpy nhood z-score, r = 30 um",sq_z_r30,abundance,100,0.03,0.03,0.03,0.029832574375101114
+"squidpy nhood z-score, r = 30 um",sq_z_r30,organization,100,1.0,0.0,1.0,-4.920903533723917
+"squidpy nhood z-score, r = 30 um",sq_z_r30,mixed,100,1.0,0.17,0.92,-10.416190764459389
+"squidpy nhood z-score, r = 30 um",sq_z_r30,shared_organization,100,1.0,0.51,0.1,-5.473802828678811
+"squidpy nhood z-score, r = 100 um",sq_z_r100,null,100,0.06,0.0,0.06,0.003409833524983077
+"squidpy nhood z-score, r = 100 um",sq_z_r100,abundance,100,0.06,0.03,0.05,-0.008282270741769591
+"squidpy nhood z-score, r = 100 um",sq_z_r100,organization,100,1.0,0.0,1.0,-15.23649384506087
+"squidpy nhood z-score, r = 100 um",sq_z_r100,mixed,100,1.0,0.05,1.0,-23.652646537978015
+"squidpy nhood z-score, r = 100 um",sq_z_r100,shared_organization,100,1.0,0.39,0.08,-8.265718810315201
+SPIAT grid entropy prevalence,spiat_prevalence,null,40,0.05,0.0,0.05,0.043333333333356885
+SPIAT grid entropy prevalence,spiat_prevalence,abundance,40,1.0,0.05,0.025,-4.2399999999999824
+SPIAT grid entropy prevalence,spiat_prevalence,organization,40,1.0,0.025,1.0,-41.495
+SPIAT grid entropy prevalence,spiat_prevalence,mixed,40,1.0,0.175,1.0,-57.93083333333334
+SPIAT grid entropy prevalence,spiat_prevalence,shared_organization,40,1.0,0.575,0.125,-16.363333333333326
+SPIAT grid entropy Moran's I,spiat_moran,null,40,0.075,0.0,0.1,0.0011294501528555869
+SPIAT grid entropy Moran's I,spiat_moran,abundance,40,0.05,0.025,0.075,-0.002353496963975083
+SPIAT grid entropy Moran's I,spiat_moran,organization,40,1.0,0.025,1.0,0.700162794497143
+SPIAT grid entropy Moran's I,spiat_moran,mixed,40,1.0,0.175,1.0,0.6421502689601191
+SPIAT grid entropy Moran's I,spiat_moran,shared_organization,40,1.0,0.075,0.075,-0.0573654478042732
+SPIAT mean grid entropy,spiat_mean_entropy,null,40,0.05,0.0,0.05,-0.000793765442359098
+SPIAT mean grid entropy,spiat_mean_entropy,abundance,40,1.0,0.325,0.075,-0.04353790459016519
+SPIAT mean grid entropy,spiat_mean_entropy,organization,40,1.0,0.0,1.0,-0.08606859625295978
+SPIAT mean grid entropy,spiat_mean_entropy,mixed,40,1.0,0.4,0.975,-0.23216843653472807
+SPIAT mean grid entropy,spiat_mean_entropy,shared_organization,40,1.0,0.625,0.1,-0.1453122103958672
+spicyR (end to end),spicyr,null,100,0.07,,,0.02006722034130052
+spicyR (end to end),spicyr,abundance,100,0.06,,,0.0700813049657658
+spicyR (end to end),spicyr,organization,100,0.25,,,-0.43325908707822514
+spicyR (end to end),spicyr,mixed,100,0.31,,,-0.41315442984123124
+spicyR (end to end),spicyr,shared_organization,100,0.09,,,-0.009791948671815771

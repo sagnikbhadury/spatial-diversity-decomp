@@ -39,6 +39,7 @@ SCENARIO_LABEL = {
     "shared_organization": "Abundance shift,\nshared organization",
 }
 # outcome column -> display name
+SPIAT_MAX_REP = 40
 OUTCOMES = {
     "hill_beta_excess": "Calibrated excess Hill beta (proposed)",
     "hill_beta_diversity": "Raw Hill beta",
@@ -70,6 +71,9 @@ def main() -> None:
         [pd.read_csv(f, keep_default_na=False, na_values=["", "NA"]) for f in sorted(r_dir.glob("spicyr_per_replicate_shard*.csv"))],
         ignore_index=True,
     )
+    # SPIAT (the slow stage) was run for replicates below SPIAT_MAX_REP in every scenario;
+    # keep that common set so its detection rates are comparable across scenarios.
+    spiat = spiat[spiat.replicate < SPIAT_MAX_REP].reset_index(drop=True)
     spiat.to_csv(OUT / "spiat_per_image.csv", index=False)
     spicy.to_csv(OUT / "spicyr_per_replicate.csv", index=False)
     per_image = per_image.merge(spiat, on=["scenario", "replicate", "img"], how="left")
@@ -138,8 +142,8 @@ def make_figure(wide: pd.DataFrame) -> None:
     short = {
         "Calibrated excess Hill beta (proposed)": "Calibrated excess beta (proposed)",
         "Raw Hill beta": "Raw Hill beta",
-        "squidpy nhood z-score, r = 30 um": "squidpy z, 30 um",
-        "squidpy nhood z-score, r = 100 um": "squidpy z, 100 um",
+        "squidpy nhood z-score, r = 30 um": "squidpy z, 30 µm",
+        "squidpy nhood z-score, r = 100 um": "squidpy z, 100 µm",
         "SPIAT grid entropy prevalence": "SPIAT prevalence",
         "SPIAT grid entropy Moran's I": "SPIAT Moran's I",
         "SPIAT mean grid entropy": "SPIAT mean entropy",
@@ -155,7 +159,7 @@ def make_figure(wide: pd.DataFrame) -> None:
         "SPIAT mean grid entropy": "#b08000",
         "spicyR (end to end)": "#9467bd",
     }
-    fig, ax = plt.subplots(figsize=(12, 4.4))
+    fig, ax = plt.subplots(figsize=(12, 5.0))
     n_m = len(methods)
     width = 0.8 / n_m
     x = np.arange(len(SCENARIOS))
@@ -166,7 +170,7 @@ def make_figure(wide: pd.DataFrame) -> None:
     ax.set_xticks(x, [SCENARIO_LABEL[s] for s in SCENARIOS])
     ax.set_ylabel("Detection rate of the group contrast")
     ax.set_ylim(0, 1.05)
-    ax.legend(ncol=4, fontsize=8, loc="upper left", frameon=False)
+    ax.legend(ncol=4, fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False)
     fig.suptitle("Group-contrast detection by method across simulation scenarios", fontsize=13, fontweight="bold")
     fig.tight_layout()
     FIG.mkdir(exist_ok=True)

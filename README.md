@@ -157,7 +157,28 @@ the q-value of the primary contrast persist. The manuscript does this in
 The simulation and calibration experiments need no data; the cohort analyses
 need the two cell tables in `data/`. The competitor study (squidpy, SPIAT,
 spicyR on the same simulated images) has a Python stage, a sharded R stage and
-a summary stage.
+a summary stage. Its result tables are in
+`revision_outputs/competitor_simulation_{replicates,summary}.csv` and the
+figure in `revision_outputs/figures/figure_9_competitor_simulation.png`.
+Detection rate of the group contrast (p < 0.05) by scenario:
+
+| Per-image statistic | Null | Abundance only | Organization only | Mixed | Abundance shift, shared organization |
+|---|---|---|---|---|---|
+| Calibrated excess beta (this package) | 0.06 | 0.06 | 1.00 | 1.00 | 0.19 |
+| Raw Hill beta | 0.08 | 1.00 | 1.00 | 1.00 | 0.93 |
+| squidpy enrichment z, 30 um | 0.05 | 0.03 | 1.00 | 1.00 | 1.00 |
+| squidpy enrichment z, 100 um | 0.06 | 0.06 | 1.00 | 1.00 | 1.00 |
+| SPIAT entropy prevalence (40 reps) | 0.05 | 1.00 | 1.00 | 1.00 | 1.00 |
+| SPIAT entropy Moran's I (40 reps) | 0.08 | 0.05 | 1.00 | 1.00 | 1.00 |
+| SPIAT mean entropy (40 reps) | 0.05 | 1.00 | 1.00 | 1.00 | 1.00 |
+| spicyR (end to end) | 0.07 | 0.06 | 0.25 | 0.31 | 0.09 |
+
+The null, abundance-only and shared-organization scenarios contain no
+organizational difference (target 0.05); the other two contain one (target 1).
+The 0.19 rate of the calibrated statistic in the shared-organization scenario is
+above nominal: the mean group coefficient there is 0.006, about 3% of the 0.187
+produced by a true organizational change, and reflects a small dependence of
+excess beta on pair composition under a fixed placement rule.
 
 ## Citation
 
