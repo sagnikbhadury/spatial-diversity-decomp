@@ -129,14 +129,18 @@ def _spatial_panels(cohort: str, pair: str, filename: str, group_names: dict[int
     source = "CRC_data_cleaned_corrected.csv" if cohort == "crc" else "IPMN1_PDAC2_data_cleaned.csv"
     cells = encode_pathology(pd.read_csv(DATA / source).dropna(subset=["type"]))
     a, b = pair.split(" × ")
-    fig, axes = plt.subplots(1, 2, figsize=(12, 5.1), constrained_layout=True)
+    # Both panels share the cohort's full image frame and an equal aspect ratio,
+    # so the two fields are drawn at the same size and the same scale.
+    x_max = float(cells.X.max()); y_max = float(cells.Y.max())
+    fig, axes = plt.subplots(1, 2, figsize=(12, 5.1), constrained_layout=True, sharex=True, sharey=True)
     for ax, (_, row) in zip(axes, chosen.iterrows()):
         image = cells[(cells.patient.astype(str) == str(row.patient)) & (cells.img.astype(str) == str(row.img)) & cells.type.isin([a, b])]
         for cell_type, color, marker in ((a, COLORS["A"], "o"), (b, COLORS["B"], "^")):
             q = image[image.type == cell_type]
             ax.scatter(q.X, q.Y, s=10, alpha=0.70, color=color, marker=marker, label=cell_type, edgecolors="none")
         ax.set_title(f"{group_names[int(row.pathology)]}: {row.img}\nbeta={row.hill_beta_diversity:.3f}; excess={row.hill_beta_excess:.3f}", loc="left", fontweight="bold")
-        ax.set_xlabel("x (µm)"); ax.set_ylabel("y (µm)"); ax.invert_yaxis(); ax.set_aspect("equal", adjustable="box")
+        ax.set_xlabel("x (µm)"); ax.set_ylabel("y (µm)")
+        ax.set_xlim(0, x_max); ax.set_ylim(y_max, 0); ax.set_aspect("equal", adjustable="box")
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 1.03))
     fig.suptitle(f"Representative {pair} fields at the primary 100-µm scale", y=1.10, fontsize=14, fontweight="bold")
