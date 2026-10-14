@@ -1,0 +1,121 @@
+quadrat_size,cell_a,cell_b,cell_pair,n_group_0,n_group_1,n_images,n_patients,eligible
+150.0,B cells,CD163+ macros,B cells × CD163+ macros,37,49,86,33,True
+150.0,B cells,CD4+ T cells,B cells × CD4+ T cells,12,7,19,17,False
+150.0,B cells,CD68+ macros,B cells × CD68+ macros,13,21,34,22,True
+150.0,B cells,CD8+ T cells,B cells × CD8+ T cells,34,42,76,32,True
+150.0,B cells,NK cells,B cells × NK cells,1,2,3,3,False
+150.0,B cells,Tregs,B cells × Tregs,8,16,24,20,False
+150.0,B cells,adipocytes,B cells × adipocytes,12,2,14,13,False
+150.0,B cells,generic immune,B cells × generic immune,18,9,27,18,False
+150.0,B cells,granulocytes,B cells × granulocytes,27,39,66,28,True
+150.0,B cells,memory CD4+ T,B cells × memory CD4+ T,32,34,66,31,True
+150.0,B cells,plasma cells,B cells × plasma cells,28,14,42,22,True
+150.0,B cells,smooth muscle,B cells × smooth muscle,29,39,68,29,True
+150.0,B cells,stroma,B cells × stroma,34,44,78,30,True
+150.0,B cells,tumor cells,B cells × tumor cells,34,44,78,32,True
+150.0,B cells,vasculature,B cells × vasculature,33,39,72,29,True
+150.0,CD163+ macros,CD4+ T cells,CD163+ macros × CD4+ T cells,14,11,25,20,True
+150.0,CD163+ macros,CD68+ macros,CD163+ macros × CD68+ macros,30,55,85,32,True
+150.0,CD163+ macros,CD8+ T cells,CD163+ macros × CD8+ T cells,58,67,125,35,True
+150.0,CD163+ macros,NK cells,CD163+ macros × NK cells,1,3,4,3,False
+150.0,CD163+ macros,Tregs,CD163+ macros × Tregs,26,55,81,32,True
+150.0,CD163+ macros,adipocytes,CD163+ macros × adipocytes,22,11,33,20,True
+150.0,CD163+ macros,generic immune,CD163+ macros × generic immune,37,25,62,29,True
+150.0,CD163+ macros,granulocytes,CD163+ macros × granulocytes,53,68,121,35,True
+150.0,CD163+ macros,memory CD4+ T,CD163+ macros × memory CD4+ T,54,68,122,35,True
+150.0,CD163+ macros,plasma cells,CD163+ macros × plasma cells,49,49,98,35,True
+150.0,CD163+ macros,smooth muscle,CD163+ macros × smooth muscle,49,62,111,34,True
+150.0,CD163+ macros,stroma,CD163+ macros × stroma,61,69,130,35,True
+150.0,CD163+ macros,tumor cells,CD163+ macros × tumor cells,59,70,129,35,True
+150.0,CD163+ macros,vasculature,CD163+ macros × vasculature,60,66,126,35,True
+150.0,CD4+ T cells,CD68+ macros,CD4+ T cells × CD68+ macros,5,2,7,7,False
+150.0,CD4+ T cells,CD8+ T cells,CD4+ T cells × CD8+ T cells,13,11,24,19,True
+150.0,CD4+ T cells,NK cells,CD4+ T cells × NK cells,1,3,4,3,False
+150.0,CD4+ T cells,Tregs,CD4+ T cells × Tregs,6,3,9,8,False
+150.0,CD4+ T cells,adipocytes,CD4+ T cells × adipocytes,4,1,5,5,False
+150.0,CD4+ T cells,generic immune,CD4+ T cells × generic immune,9,2,11,10,False
+150.0,CD4+ T cells,granulocytes,CD4+ T cells × granulocytes,8,9,17,13,False
+150.0,CD4+ T cells,memory CD4+ T,CD4+ T cells × memory CD4+ T,14,7,21,19,False
+150.0,CD4+ T cells,plasma cells,CD4+ T cells × plasma cells,9,5,14,12,False
+150.0,CD4+ T cells,smooth muscle,CD4+ T cells × smooth muscle,6,6,12,11,False
+150.0,CD4+ T cells,stroma,CD4+ T cells × stroma,10,6,16,13,False
+150.0,CD4+ T cells,tumor cells,CD4+ T cells × tumor cells,10,9,19,15,False
+150.0,CD4+ T cells,vasculature,CD4+ T cells × vasculature,13,9,22,19,False
+150.0,CD68+ macros,CD8+ T cells,CD68+ macros × CD8+ T cells,24,49,73,31,True
+150.0,CD68+ macros,NK cells,CD68+ macros × NK cells,0,1,1,1,False
+150.0,CD68+ macros,Tregs,CD68+ macros × Tregs,5,16,21,14,False
+150.0,CD68+ macros,adipocytes,CD68+ macros × adipocytes,0,0,0,0,False
+150.0,CD68+ macros,generic immune,CD68+ macros × generic immune,6,3,9,9,False
+150.0,CD68+ macros,granulocytes,CD68+ macros × granulocytes,19,44,63,27,True
+150.0,CD68+ macros,memory CD4+ T,CD68+ macros × memory CD4+ T,21,43,64,30,True
+150.0,CD68+ macros,plasma cells,CD68+ macros × plasma cells,11,22,33,20,True
+150.0,CD68+ macros,smooth muscle,CD68+ macros × smooth muscle,23,44,67,27,True
+150.0,CD68+ macros,stroma,CD68+ macros × stroma,27,49,76,29,True
+150.0,CD68+ macros,tumor cells,CD68+ macros × tumor cells,24,54,78,31,True
+150.0,CD68+ macros,vasculature,CD68+ macros × vasculature,26,49,75,29,True
+150.0,CD8+ T cells,NK cells,CD8+ T cells × NK cells,1,3,4,3,False
+150.0,CD8+ T cells,Tregs,CD8+ T cells × Tregs,21,45,66,31,True
+150.0,CD8+ T cells,adipocytes,CD8+ T cells × adipocytes,16,11,27,19,True
+150.0,CD8+ T cells,generic immune,CD8+ T cells × generic immune,27,20,47,24,True
+150.0,CD8+ T cells,granulocytes,CD8+ T cells × granulocytes,41,64,105,34,True
+150.0,CD8+ T cells,memory CD4+ T,CD8+ T cells × memory CD4+ T,43,63,106,35,True
+150.0,CD8+ T cells,plasma cells,CD8+ T cells × plasma cells,38,43,81,33,True
+150.0,CD8+ T cells,smooth muscle,CD8+ T cells × smooth muscle,45,59,104,34,True
+150.0,CD8+ T cells,stroma,CD8+ T cells × stroma,53,67,120,35,True
+150.0,CD8+ T cells,tumor cells,CD8+ T cells × tumor cells,53,65,118,35,True
+150.0,CD8+ T cells,vasculature,CD8+ T cells × vasculature,48,64,112,34,True
+150.0,NK cells,Tregs,NK cells × Tregs,0,2,2,2,False
+150.0,NK cells,adipocytes,NK cells × adipocytes,0,1,1,1,False
+150.0,NK cells,generic immune,NK cells × generic immune,0,3,3,2,False
+150.0,NK cells,granulocytes,NK cells × granulocytes,0,3,3,2,False
+150.0,NK cells,memory CD4+ T,NK cells × memory CD4+ T,1,2,3,3,False
+150.0,NK cells,plasma cells,NK cells × plasma cells,0,1,1,1,False
+150.0,NK cells,smooth muscle,NK cells × smooth muscle,0,3,3,2,False
+150.0,NK cells,stroma,NK cells × stroma,0,3,3,2,False
+150.0,NK cells,tumor cells,NK cells × tumor cells,0,3,3,2,False
+150.0,NK cells,vasculature,NK cells × vasculature,0,3,3,2,False
+150.0,Tregs,adipocytes,Tregs × adipocytes,1,3,4,3,False
+150.0,Tregs,generic immune,Tregs × generic immune,6,5,11,10,False
+150.0,Tregs,granulocytes,Tregs × granulocytes,17,43,60,28,True
+150.0,Tregs,memory CD4+ T,Tregs × memory CD4+ T,16,38,54,29,True
+150.0,Tregs,plasma cells,Tregs × plasma cells,11,18,29,19,True
+150.0,Tregs,smooth muscle,Tregs × smooth muscle,20,42,62,28,True
+150.0,Tregs,stroma,Tregs × stroma,24,44,68,30,True
+150.0,Tregs,tumor cells,Tregs × tumor cells,26,50,76,32,True
+150.0,Tregs,vasculature,Tregs × vasculature,21,43,64,27,True
+150.0,adipocytes,generic immune,adipocytes × generic immune,6,3,9,9,False
+150.0,adipocytes,granulocytes,adipocytes × granulocytes,12,8,20,14,False
+150.0,adipocytes,memory CD4+ T,adipocytes × memory CD4+ T,17,8,25,18,False
+150.0,adipocytes,plasma cells,adipocytes × plasma cells,11,4,15,12,False
+150.0,adipocytes,smooth muscle,adipocytes × smooth muscle,13,7,20,15,False
+150.0,adipocytes,stroma,adipocytes × stroma,19,10,29,19,True
+150.0,adipocytes,tumor cells,adipocytes × tumor cells,19,10,29,19,True
+150.0,adipocytes,vasculature,adipocytes × vasculature,19,9,28,19,False
+150.0,generic immune,granulocytes,generic immune × granulocytes,24,21,45,26,True
+150.0,generic immune,memory CD4+ T,generic immune × memory CD4+ T,24,16,40,23,True
+150.0,generic immune,plasma cells,generic immune × plasma cells,17,15,32,20,True
+150.0,generic immune,smooth muscle,generic immune × smooth muscle,24,18,42,27,True
+150.0,generic immune,stroma,generic immune × stroma,29,23,52,27,True
+150.0,generic immune,tumor cells,generic immune × tumor cells,34,26,60,30,True
+150.0,generic immune,vasculature,generic immune × vasculature,32,21,53,26,True
+150.0,granulocytes,memory CD4+ T,granulocytes × memory CD4+ T,36,62,98,34,True
+150.0,granulocytes,plasma cells,granulocytes × plasma cells,30,46,76,33,True
+150.0,granulocytes,smooth muscle,granulocytes × smooth muscle,37,60,97,32,True
+150.0,granulocytes,stroma,granulocytes × stroma,44,65,109,35,True
+150.0,granulocytes,tumor cells,granulocytes × tumor cells,41,67,108,34,True
+150.0,granulocytes,vasculature,granulocytes × vasculature,45,62,107,33,True
+150.0,memory CD4+ T,plasma cells,memory CD4+ T × plasma cells,38,41,79,33,True
+150.0,memory CD4+ T,smooth muscle,memory CD4+ T × smooth muscle,40,57,97,34,True
+150.0,memory CD4+ T,stroma,memory CD4+ T × stroma,48,64,112,35,True
+150.0,memory CD4+ T,tumor cells,memory CD4+ T × tumor cells,47,64,111,35,True
+150.0,memory CD4+ T,vasculature,memory CD4+ T × vasculature,47,61,108,35,True
+150.0,plasma cells,smooth muscle,plasma cells × smooth muscle,34,38,72,33,True
+150.0,plasma cells,stroma,plasma cells × stroma,40,43,83,31,True
+150.0,plasma cells,tumor cells,plasma cells × tumor cells,39,47,86,34,True
+150.0,plasma cells,vasculature,plasma cells × vasculature,38,39,77,31,True
+150.0,smooth muscle,stroma,smooth muscle × stroma,46,59,105,34,True
+150.0,smooth muscle,tumor cells,smooth muscle × tumor cells,42,62,104,33,True
+150.0,smooth muscle,vasculature,smooth muscle × vasculature,42,57,99,34,True
+150.0,stroma,tumor cells,stroma × tumor cells,54,67,121,35,True
+150.0,stroma,vasculature,stroma × vasculature,52,61,113,34,True
+150.0,tumor cells,vasculature,tumor cells × vasculature,53,63,116,34,True

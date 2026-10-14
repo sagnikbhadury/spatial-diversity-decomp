@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diversity-decomp"
+version = "0.2.0"
+description = "Permutation-calibrated Hill beta diversity and mediation decomposition for pairwise spatial heterogeneity in multiplexed tissue images"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Sagnik Bhadury", email = "bhadury@upenn.edu" }]
+keywords = ["spatial statistics", "multiplexed imaging", "Hill diversity", "mediation", "tumor microenvironment"]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "statsmodels>=0.14",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7", "seaborn>=0.13"]
+competitors = ["squidpy>=1.6", "anndata>=0.10"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+diversity-decomp = "diversity_decomp.cli:main"
+
+[tool.setuptools]
+packages = ["diversity_decomp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,14 @@
+# Patient-level cell tables are never committed
+data/*.csv
+data/*.parquet
+# Large per-image simulation table (regenerate with analysis/run_competitor_simulation.py)
+revision_outputs/competitor_per_image.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+# Per-image pair tables derived from patient cohorts are not committed
+revision_outputs/*_primary_pair_table.csv

@@ -1,0 +1,4 @@
+pattern,mean_local_diversity,sd_local_diversity,fraction_mixed_quadrats
+uniform segregation,0.0,0.0,0.0
+uniform mixing,1.0,0.0,1.0
+patchy mixture,0.5,0.5050762722761054,0.5

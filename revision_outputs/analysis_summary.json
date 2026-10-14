@@ -1,0 +1,85 @@
+{
+  "primary_quadrat_size_um": 100.0,
+  "min_cells_each_per_image": 10,
+  "min_cells_per_occupied_quadrat": 3,
+  "min_eligible_quadrats": 8,
+  "min_images_per_group": 10,
+  "primary_bootstrap_replicates": 999,
+  "primary_label_permutations_per_image": 99,
+  "cohorts": [
+    {
+      "cohort": "CRC",
+      "cells": 244504,
+      "patients": 35,
+      "images": 140,
+      "cell_types": [
+        "B cells",
+        "CD163+ macros",
+        "CD4+ T cells",
+        "CD68+ macros",
+        "CD8+ T cells",
+        "NK cells",
+        "Tregs",
+        "adipocytes",
+        "generic immune",
+        "granulocytes",
+        "memory CD4+ T",
+        "plasma cells",
+        "smooth muscle",
+        "stroma",
+        "tumor cells",
+        "vasculature"
+      ],
+      "possible_pairs": 120,
+      "primary_eligible_pairs": 74,
+      "primary_total_discoveries": 1,
+      "primary_abundance_discoveries": 0,
+      "primary_residual_discoveries": 0,
+      "sensitivity_sizes": [
+        50.0,
+        75.0,
+        100.0,
+        125.0,
+        150.0
+      ],
+      "eligible_pairs_by_size": {
+        "50": 51,
+        "75": 68,
+        "100": 74,
+        "125": 79,
+        "150": 79
+      }
+    },
+    {
+      "cohort": "PANC",
+      "cells": 274332,
+      "patients": 141,
+      "images": 207,
+      "cell_types": [
+        "CD163 macrophage",
+        "CD4 T cell",
+        "CD8 T cell",
+        "Epithelial"
+      ],
+      "possible_pairs": 6,
+      "primary_eligible_pairs": 1,
+      "primary_total_discoveries": 1,
+      "primary_abundance_discoveries": 0,
+      "primary_residual_discoveries": 1,
+      "sensitivity_sizes": [
+        50.0,
+        75.0,
+        100.0,
+        125.0,
+        150.0
+      ],
+      "eligible_pairs_by_size": {
+        "50": 1,
+        "75": 1,
+        "100": 1,
+        "125": 1,
+        "150": 1
+      }
+    }
+  ]
+}

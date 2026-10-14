@@ -1,0 +1,7 @@
+cell_a,cell_b,cell_pair,n_group_0,n_group_1,n_images,n_patients,eligible
+CD163 macrophage,CD4 T cell,CD163 macrophage × CD4 T cell,0,2,2,2,False
+CD163 macrophage,CD8 T cell,CD163 macrophage × CD8 T cell,0,1,1,1,False
+CD163 macrophage,Epithelial,CD163 macrophage × Epithelial,0,0,0,0,False
+CD4 T cell,CD8 T cell,CD4 T cell × CD8 T cell,36,39,75,66,True
+CD4 T cell,Epithelial,CD4 T cell × Epithelial,0,6,6,6,False
+CD8 T cell,Epithelial,CD8 T cell × Epithelial,0,3,3,3,False

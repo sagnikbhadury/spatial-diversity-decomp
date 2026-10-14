@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the manuscript below."
+title: "diversity-decomp: permutation-calibrated Hill beta diversity and mediation decomposition for pairwise spatial heterogeneity"
+version: 0.2.0
+date-released: 2026-10-14
+authors:
+  - family-names: Bhadury
+    given-names: Sagnik
+    affiliation: "Department of Epidemiology, Biostatistics and Informatics, University of Pennsylvania"
+  - family-names: Frankel
+    given-names: Timothy L.
+    affiliation: "Department of Surgery, University of Michigan"
+  - family-names: Rao
+    given-names: Arvind
+    affiliation: "Department of Computational Medicine and Bioinformatics, University of Michigan"
+preferred-citation:
+  type: article
+  title: "A permutation-calibrated mediation framework identifies compositional and organizational pathways in spatial cellular heterogeneity"
+  authors:
+    - family-names: Bhadury
+      given-names: Sagnik
+    - family-names: Frankel
+      given-names: Timothy L.
+    - family-names: Rao
+      given-names: Arvind
+  year: 2026
+  journal: "manuscript in preparation"
