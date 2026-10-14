@@ -136,45 +136,56 @@ def main() -> None:
     make_figure(wide)
 
 
+# Replicates the manuscript-wide palette defined in analysis/make_revision_figures.py.
+COLORS = {
+    "raw": "#BDBDBD", "cal": "#1B7F5E", "count": "#E69F00", "resid": "#0072B2",
+    "group0": "#FFFFFF", "group1": "#4D4D4D", "A": "#2B2B2B", "B": "#E69F00", "edge": "#000000",
+}
+
+
 def make_figure(wide: pd.DataFrame) -> None:
-    plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False, "savefig.dpi": 300})
+    """Method x scenario matrix of detection rates: grey level = rate (white 0, dark 1)."""
+    plt.rcParams.update({"font.size": 8, "axes.labelsize": 9, "xtick.labelsize": 8, "ytick.labelsize": 8, "savefig.dpi": 300})
     methods = list(wide.index)
     short = {
-        "Calibrated excess Hill beta (proposed)": "Calibrated excess beta (proposed)",
+        "Calibrated excess Hill beta (proposed)": "Calibrated excess Hill beta (proposed)",
         "Raw Hill beta": "Raw Hill beta",
-        "squidpy nhood z-score, r = 30 um": "squidpy z, 30 µm",
-        "squidpy nhood z-score, r = 100 um": "squidpy z, 100 µm",
-        "SPIAT grid entropy prevalence": "SPIAT prevalence",
-        "SPIAT grid entropy Moran's I": "SPIAT Moran's I",
-        "SPIAT mean grid entropy": "SPIAT mean entropy",
-        "spicyR (end to end)": "spicyR",
+        "squidpy nhood z-score, r = 30 um": "squidpy neighbourhood z, r = 30 µm",
+        "squidpy nhood z-score, r = 100 um": "squidpy neighbourhood z, r = 100 µm",
+        "SPIAT grid entropy prevalence": "SPIAT grid-entropy prevalence",
+        "SPIAT grid entropy Moran's I": "SPIAT grid-entropy Moran's I",
+        "SPIAT mean grid entropy": "SPIAT mean grid entropy",
+        "spicyR (end to end)": "spicyR (end to end)",
     }
-    colors = {
-        "Calibrated excess Hill beta (proposed)": "#2a9d8f",
-        "Raw Hill beta": "#7f7f7f",
-        "squidpy nhood z-score, r = 30 um": "#1f77b4",
-        "squidpy nhood z-score, r = 100 um": "#6baed6",
-        "SPIAT grid entropy prevalence": "#e69f00",
-        "SPIAT grid entropy Moran's I": "#f4c35b",
-        "SPIAT mean grid entropy": "#b08000",
-        "spicyR (end to end)": "#9467bd",
+    values = wide.loc[methods, SCENARIOS].to_numpy(dtype=float)
+    fig, ax = plt.subplots(figsize=(6.3, 3.2), constrained_layout=True)
+    ax.imshow(values, cmap="Greys", vmin=0, vmax=1, aspect="auto", interpolation="nearest")
+    n_rows, n_cols = values.shape
+    for i in range(n_rows):
+        for j in range(n_cols):
+            v = values[i, j]
+            if np.isnan(v):
+                ax.text(j, i, "n/a", ha="center", va="center", fontsize=8, color="0.3")
+            else:
+                ax.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=8, color="white" if v > 0.5 else "black")
+    # white cell borders so adjacent dark cells stay distinguishable
+    ax.set_xticks(np.arange(-0.5, n_cols, 1), minor=True); ax.set_yticks(np.arange(-0.5, n_rows, 1), minor=True)
+    ax.grid(which="minor", color="white", lw=1.2); ax.tick_params(which="minor", length=0)
+    column_label = {
+        "null": "Null",
+        "abundance": "Abundance\nonly",
+        "organization": "Organization\nonly",
+        "mixed": "Mixed",
+        "shared_organization": "Abundance shift,\nshared\norganization",
     }
-    fig, ax = plt.subplots(figsize=(12, 5.0))
-    n_m = len(methods)
-    width = 0.8 / n_m
-    x = np.arange(len(SCENARIOS))
-    for i, m in enumerate(methods):
-        ax.bar(x + (i - (n_m - 1) / 2) * width, wide.loc[m, SCENARIOS].to_numpy(), width,
-               label=short.get(m, m), color=colors.get(m, "#333333"))
-    ax.axhline(0.05, color="black", linestyle="--", linewidth=1)
-    ax.set_xticks(x, [SCENARIO_LABEL[s] for s in SCENARIOS])
-    ax.set_ylabel("Detection rate of the group contrast")
-    ax.set_ylim(0, 1.05)
-    ax.legend(ncol=4, fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.16), frameon=False)
-    fig.suptitle("Group-contrast detection by method across simulation scenarios", fontsize=13, fontweight="bold")
-    fig.tight_layout()
+    headers = [f"{column_label[s]}\ntarget {1 if HAS_ORGANIZATION[s] else 0.05}" for s in SCENARIOS]
+    ax.set_xticks(np.arange(n_cols), headers); ax.xaxis.tick_top(); ax.tick_params(axis="x", length=0)
+    ax.set_yticks(np.arange(n_rows), [short.get(m, m) for m in methods]); ax.tick_params(axis="y", length=0)
+    for spine in ax.spines.values():
+        spine.set_visible(False)
+    ax.set_xlabel("Detection rate of the group contrast (share of replicates with p < 0.05)\ncell shade: white = 0, black = 1", fontsize=8)
     FIG.mkdir(exist_ok=True)
-    fig.savefig(FIG / "figure_9_competitor_simulation.png", bbox_inches="tight", facecolor="white")
+    fig.savefig(FIG / "figure_9_competitor_simulation.png", facecolor="white")
     plt.close(fig)
 
 
