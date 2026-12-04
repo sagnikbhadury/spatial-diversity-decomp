@@ -183,3 +183,7 @@ excess beta on pair composition under a fixed placement rule.
 ## Citation
 
 See `CITATION.cff`.
+
+## License
+
+MIT; see `LICENSE`.

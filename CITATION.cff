@@ -3,6 +3,7 @@ message: "If you use this software, please cite the manuscript below."
 title: "diversity-decomp: permutation-calibrated Hill beta diversity and mediation decomposition for pairwise spatial heterogeneity"
 version: 0.2.0
 date-released: 2026-10-14
+license: MIT
 authors:
   - family-names: Bhadury
     given-names: Sagnik

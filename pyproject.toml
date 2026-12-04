@@ -8,6 +8,7 @@ version = "0.2.0"
 description = "Permutation-calibrated Hill beta diversity and mediation decomposition for pairwise spatial heterogeneity in multiplexed tissue images"
 readme = "README.md"
 requires-python = ">=3.10"
+license = { text = "MIT" }
 authors = [{ name = "Sagnik Bhadury", email = "bhadury@upenn.edu" }]
 keywords = ["spatial statistics", "multiplexed imaging", "Hill diversity", "mediation", "tumor microenvironment"]
 dependencies = [
